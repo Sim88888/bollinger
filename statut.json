@@ -1,16 +1,16 @@
 {
- "passage": "2026-11-28T17:06:37+00:00",
- "mis_a_jour": 10,
+ "passage": "2026-11-28T17:16:42+00:00",
+ "mis_a_jour": 4,
  "disponibles": 36,
  "total": 36,
- "en_retard": 26,
- "arret": null,
+ "en_retard": 22,
+ "arret": "Yahoo refuse cette adresse IP",
  "erreurs": [
-  "TLT: HTTP Error 429: Too Many Requests",
-  "PA=F: HTTP Error 429: Too Many Requests",
-  "MAGS: HTTP Error 429: Too Many Requests",
-  "AAXJ: HTTP Error 429: Too Many Requests",
-  "EUNM.DE: HTTP Error 429: Too Many Requests"
+  "ETH-USD: HTTP Error 429: Too Many Requests",
+  "CW8.PA: HTTP Error 429: Too Many Requests",
+  "IDTP.L: HTTP Error 429: Too Many Requests",
+  "XFVT.DE: HTTP Error 429: Too Many Requests",
+  "IUSN.DE: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
