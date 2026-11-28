@@ -1,15 +1,13 @@
 {
- "passage": "2026-11-28T17:27:30+00:00",
+ "passage": "2026-11-28T17:37:12+00:00",
  "mis_a_jour": 12,
  "disponibles": 36,
  "total": 36,
- "en_retard": 10,
+ "en_retard": 1,
  "arret": null,
  "erreurs": [
-  "ETH-USD: HTTP Error 429: Too Many Requests",
-  "EEM: HTTP Error 429: Too Many Requests",
-  "GDX: HTTP Error 429: Too Many Requests",
-  "IEUS: HTTP Error 429: Too Many Requests"
+  "GLD: HTTP Error 429: Too Many Requests",
+  "GOAI.PA: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
