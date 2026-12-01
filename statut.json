@@ -1,15 +1,16 @@
 {
- "passage": "2026-12-01T11:14:41+00:00",
- "mis_a_jour": 8,
+ "passage": "2026-12-01T11:27:57+00:00",
+ "mis_a_jour": 9,
  "disponibles": 36,
  "total": 36,
- "en_retard": 26,
+ "en_retard": 17,
  "arret": null,
  "erreurs": [
-  "BRK-B: HTTP Error 429: Too Many Requests",
   "AWAT.PA: HTTP Error 429: Too Many Requests",
-  "PA=F: HTTP Error 429: Too Many Requests",
-  "EUNM.DE: HTTP Error 429: Too Many Requests"
+  "TLT: HTTP Error 429: Too Many Requests",
+  "PL=F: HTTP Error 429: Too Many Requests",
+  "IUSN.DE: HTTP Error 429: Too Many Requests",
+  "ETH-USD: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
