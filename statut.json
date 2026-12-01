@@ -1,14 +1,12 @@
 {
- "passage": "2026-12-01T09:00:12+00:00",
+ "passage": "2026-12-01T09:10:21+00:00",
  "mis_a_jour": 12,
  "disponibles": 36,
  "total": 36,
- "en_retard": 24,
+ "en_retard": 12,
  "arret": null,
  "erreurs": [
-  "GOAI.PA: HTTP Error 429: Too Many Requests",
-  "SIL: HTTP Error 429: Too Many Requests",
-  "PA=F: HTTP Error 429: Too Many Requests"
+  "XOP: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
