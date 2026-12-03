@@ -1,15 +1,16 @@
 {
- "passage": "2026-12-03T02:34:46+00:00",
- "mis_a_jour": 11,
+ "passage": "2026-12-03T02:47:50+00:00",
+ "mis_a_jour": 12,
  "disponibles": 36,
  "total": 36,
- "en_retard": 13,
+ "en_retard": 1,
  "arret": null,
  "erreurs": [
-  "EUNM.DE: HTTP Error 429: Too Many Requests",
   "AAXJ: HTTP Error 429: Too Many Requests",
-  "LTUR.DE: HTTP Error 429: Too Many Requests",
-  "TLT: HTTP Error 429: Too Many Requests"
+  "NCLR.L: HTTP Error 429: Too Many Requests",
+  "LIT: HTTP Error 429: Too Many Requests",
+  "CW8.PA: HTTP Error 429: Too Many Requests",
+  "PA=F: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
