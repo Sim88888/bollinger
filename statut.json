@@ -1,14 +1,14 @@
 {
- "passage": "2026-12-04T07:25:46+00:00",
- "mis_a_jour": 12,
+ "passage": "2026-12-04T07:37:09+00:00",
+ "mis_a_jour": 10,
  "disponibles": 36,
  "total": 36,
- "en_retard": 7,
+ "en_retard": 3,
  "arret": null,
  "erreurs": [
-  "BX4.PA: HTTP Error 429: Too Many Requests",
-  "D5BI.DE: HTTP Error 429: Too Many Requests",
-  "^GSPC: HTTP Error 429: Too Many Requests"
+  "BZ=F: HTTP Error 429: Too Many Requests",
+  "GDX: HTTP Error 429: Too Many Requests",
+  "XFVT.DE: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
