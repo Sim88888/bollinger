@@ -1,16 +1,12 @@
 {
- "passage": "2026-12-05T12:03:28+00:00",
- "mis_a_jour": 3,
+ "passage": "2026-12-05T12:12:55+00:00",
+ "mis_a_jour": 12,
  "disponibles": 36,
  "total": 36,
- "en_retard": 33,
- "arret": "Yahoo refuse cette adresse IP",
+ "en_retard": 21,
+ "arret": null,
  "erreurs": [
-  "BX4.PA: HTTP Error 429: Too Many Requests",
-  "D5BI.DE: HTTP Error 429: Too Many Requests",
-  "VFEA.DE: HTTP Error 429: Too Many Requests",
-  "SIL: HTTP Error 429: Too Many Requests",
-  "ETH-USD: HTTP Error 429: Too Many Requests"
+  "GDX: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
