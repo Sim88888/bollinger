@@ -1,12 +1,13 @@
 {
- "passage": "2026-12-08T14:55:41+00:00",
- "mis_a_jour": 11,
+ "passage": "2026-12-08T15:05:29+00:00",
+ "mis_a_jour": 12,
  "disponibles": 36,
  "total": 36,
- "en_retard": 5,
+ "en_retard": 1,
  "arret": null,
  "erreurs": [
-  "IDTP.L: HTTP Error 429: Too Many Requests"
+  "LIT: HTTP Error 429: Too Many Requests",
+  "GDX: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
