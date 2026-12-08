@@ -1,14 +1,12 @@
 {
- "passage": "2026-12-08T08:26:43+00:00",
+ "passage": "2026-12-08T14:32:57+00:00",
  "mis_a_jour": 11,
  "disponibles": 36,
  "total": 36,
- "en_retard": 1,
+ "en_retard": 25,
  "arret": null,
  "erreurs": [
-  "PA=F: HTTP Error 429: Too Many Requests",
-  "LIT: HTTP Error 429: Too Many Requests",
-  "XFVT.DE: HTTP Error 429: Too Many Requests"
+  "COMO.PA: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
