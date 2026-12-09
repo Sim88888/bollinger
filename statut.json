@@ -1,14 +1,15 @@
 {
- "passage": "2026-12-09T07:15:19+00:00",
- "mis_a_jour": 11,
+ "passage": "2026-12-09T07:28:11+00:00",
+ "mis_a_jour": 10,
  "disponibles": 36,
  "total": 36,
- "en_retard": 12,
+ "en_retard": 7,
  "arret": null,
  "erreurs": [
-  "GOAI.PA: HTTP Error 429: Too Many Requests",
-  "IEUS: HTTP Error 429: Too Many Requests",
-  "BZ=F: HTTP Error 429: Too Many Requests"
+  "EURUSD=X: HTTP Error 429: Too Many Requests",
+  "TLT: HTTP Error 429: Too Many Requests",
+  "LIT: HTTP Error 429: Too Many Requests",
+  "BRK-B: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
