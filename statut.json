@@ -1,12 +1,13 @@
 {
- "passage": "2026-12-09T17:02:18+00:00",
+ "passage": "2026-12-09T17:11:46+00:00",
  "mis_a_jour": 12,
  "disponibles": 36,
  "total": 36,
- "en_retard": 13,
+ "en_retard": 1,
  "arret": null,
  "erreurs": [
-  "BX4.PA: HTTP Error 429: Too Many Requests"
+  "NCLR.L: HTTP Error 429: Too Many Requests",
+  "LTUR.DE: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
