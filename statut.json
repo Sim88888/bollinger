@@ -1,16 +1,12 @@
 {
- "passage": "2026-12-09T16:52:53+00:00",
- "mis_a_jour": 11,
+ "passage": "2026-12-09T17:02:18+00:00",
+ "mis_a_jour": 12,
  "disponibles": 36,
  "total": 36,
- "en_retard": 25,
+ "en_retard": 13,
  "arret": null,
  "erreurs": [
-  "NRJC.PA: HTTP Error 429: Too Many Requests",
-  "TLT: HTTP Error 429: Too Many Requests",
-  "BRK-B: HTTP Error 429: Too Many Requests",
-  "BX4.PA: HTTP Error 429: Too Many Requests",
-  "SI=F: HTTP Error 429: Too Many Requests"
+  "BX4.PA: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
