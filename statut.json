@@ -1,14 +1,13 @@
 {
- "passage": "2026-12-11T23:23:23+00:00",
+ "passage": "2026-12-11T23:32:46+00:00",
  "mis_a_jour": 12,
  "disponibles": 36,
  "total": 36,
- "en_retard": 24,
+ "en_retard": 12,
  "arret": null,
  "erreurs": [
-  "EUNM.DE: HTTP Error 429: Too Many Requests",
-  "GOAI.PA: HTTP Error 429: Too Many Requests",
-  "XOP: HTTP Error 429: Too Many Requests"
+  "TLT: HTTP Error 429: Too Many Requests",
+  "GLD: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
