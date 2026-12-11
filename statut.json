@@ -1,15 +1,15 @@
 {
- "passage": "2026-12-11T20:02:29+00:00",
- "mis_a_jour": 7,
+ "passage": "2026-12-11T20:11:14+00:00",
+ "mis_a_jour": 2,
  "disponibles": 36,
  "total": 36,
- "en_retard": 2,
- "arret": null,
+ "en_retard": 1,
+ "arret": "Yahoo refuse cette adresse IP",
  "erreurs": [
   "AWAT.PA: HTTP Error 429: Too Many Requests",
-  "IEUS: HTTP Error 429: Too Many Requests",
-  "^GSPC: HTTP Error 429: Too Many Requests",
-  "PL=F: HTTP Error 429: Too Many Requests"
+  "LTUR.DE: HTTP Error 429: Too Many Requests",
+  "SI=F: HTTP Error 429: Too Many Requests",
+  "EEM: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
