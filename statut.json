@@ -1,14 +1,12 @@
 {
- "passage": "2026-12-11T19:41:20+00:00",
- "mis_a_jour": 12,
+ "passage": "2026-12-11T19:49:43+00:00",
+ "mis_a_jour": 15,
  "disponibles": 36,
  "total": 36,
- "en_retard": 24,
+ "en_retard": 9,
  "arret": null,
  "erreurs": [
-  "XOP: HTTP Error 429: Too Many Requests",
-  "MAGS: HTTP Error 429: Too Many Requests",
-  "NRJC.PA: HTTP Error 429: Too Many Requests"
+  "D5BI.DE: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
