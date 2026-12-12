@@ -1,14 +1,16 @@
 {
- "passage": "2026-12-11T23:41:57+00:00",
+ "passage": "2026-12-12T11:58:48+00:00",
  "mis_a_jour": 12,
  "disponibles": 36,
  "total": 36,
- "en_retard": 0,
+ "en_retard": 24,
  "arret": null,
  "erreurs": [
-  "GDX: HTTP Error 429: Too Many Requests",
-  "IEUS: HTTP Error 429: Too Many Requests",
-  "^GSPC: HTTP Error 429: Too Many Requests"
+  "SI=F: HTTP Error 429: Too Many Requests",
+  "PA=F: HTTP Error 429: Too Many Requests",
+  "NRJC.PA: HTTP Error 429: Too Many Requests",
+  "EUNM.DE: HTTP Error 429: Too Many Requests",
+  "XOP: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
