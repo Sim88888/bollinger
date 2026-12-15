@@ -1,14 +1,13 @@
 {
- "passage": "2026-12-15T16:10:49+00:00",
- "mis_a_jour": 10,
+ "passage": "2026-12-15T16:21:03+00:00",
+ "mis_a_jour": 11,
  "disponibles": 36,
  "total": 36,
- "en_retard": 26,
+ "en_retard": 15,
  "arret": null,
  "erreurs": [
-  "SIL: HTTP Error 429: Too Many Requests",
-  "VFEA.DE: HTTP Error 429: Too Many Requests",
-  "MAGS: HTTP Error 429: Too Many Requests"
+  "BTC-EUR: HTTP Error 429: Too Many Requests",
+  "PL=F: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
