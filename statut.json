@@ -1,13 +1,12 @@
 {
- "passage": "2026-12-15T16:21:03+00:00",
+ "passage": "2026-12-15T16:30:09+00:00",
  "mis_a_jour": 11,
  "disponibles": 36,
  "total": 36,
- "en_retard": 15,
+ "en_retard": 4,
  "arret": null,
  "erreurs": [
-  "BTC-EUR: HTTP Error 429: Too Many Requests",
-  "PL=F: HTTP Error 429: Too Many Requests"
+  "ETH-USD: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
