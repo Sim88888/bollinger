@@ -1,14 +1,12 @@
 {
- "passage": "2026-12-16T14:40:03+00:00",
- "mis_a_jour": 10,
+ "passage": "2026-12-16T14:48:40+00:00",
+ "mis_a_jour": 12,
  "disponibles": 36,
  "total": 36,
- "en_retard": 14,
+ "en_retard": 2,
  "arret": null,
  "erreurs": [
-  "BZ=F: HTTP Error 429: Too Many Requests",
-  "EUNM.DE: HTTP Error 429: Too Many Requests",
-  "TLT: HTTP Error 429: Too Many Requests"
+  "URA: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
