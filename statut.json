@@ -1,15 +1,12 @@
 {
- "passage": "2026-12-17T09:56:25+00:00",
- "mis_a_jour": 8,
+ "passage": "2026-12-17T10:05:49+00:00",
+ "mis_a_jour": 11,
  "disponibles": 36,
  "total": 36,
- "en_retard": 28,
- "arret": "Yahoo refuse cette adresse IP",
+ "en_retard": 17,
+ "arret": null,
  "erreurs": [
-  "BTC-EUR: HTTP Error 429: Too Many Requests",
-  "GLD: HTTP Error 429: Too Many Requests",
-  "LTUR.DE: HTTP Error 429: Too Many Requests",
-  "GDX: HTTP Error 429: Too Many Requests"
+  "GLD: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
