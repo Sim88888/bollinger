@@ -1,14 +1,15 @@
 {
- "passage": "2026-12-17T18:46:44+00:00",
- "mis_a_jour": 10,
+ "passage": "2026-12-17T19:00:16+00:00",
+ "mis_a_jour": 8,
  "disponibles": 36,
  "total": 36,
- "en_retard": 2,
+ "en_retard": 1,
  "arret": null,
  "erreurs": [
-  "TLT: HTTP Error 429: Too Many Requests",
   "MAGS: HTTP Error 429: Too Many Requests",
-  "GLD: HTTP Error 429: Too Many Requests"
+  "BZ=F: HTTP Error 429: Too Many Requests",
+  "AAXJ: HTTP Error 429: Too Many Requests",
+  "HG=F: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
