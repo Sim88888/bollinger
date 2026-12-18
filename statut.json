@@ -1,13 +1,13 @@
 {
- "passage": "2026-12-18T12:47:01+00:00",
- "mis_a_jour": 12,
+ "passage": "2026-12-18T12:57:26+00:00",
+ "mis_a_jour": 11,
  "disponibles": 36,
  "total": 36,
- "en_retard": 17,
+ "en_retard": 6,
  "arret": null,
  "erreurs": [
-  "SIL: HTTP Error 429: Too Many Requests",
-  "CW8.PA: HTTP Error 429: Too Many Requests"
+  "VFEA.DE: HTTP Error 429: Too Many Requests",
+  "EURUSD=X: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
