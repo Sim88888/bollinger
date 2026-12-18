@@ -1,13 +1,16 @@
 {
- "passage": "2026-12-18T22:10:02+00:00",
- "mis_a_jour": 11,
+ "passage": "2026-12-18T22:23:30+00:00",
+ "mis_a_jour": 8,
  "disponibles": 36,
  "total": 36,
- "en_retard": 14,
+ "en_retard": 6,
  "arret": null,
  "erreurs": [
-  "BRK-B: HTTP Error 429: Too Many Requests",
-  "SIL: HTTP Error 429: Too Many Requests"
+  "SIL: HTTP Error 429: Too Many Requests",
+  "XOP: HTTP Error 429: Too Many Requests",
+  "LIT: HTTP Error 429: Too Many Requests",
+  "GOAI.PA: HTTP Error 429: Too Many Requests",
+  "D5BI.DE: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
