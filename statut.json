@@ -1,14 +1,15 @@
 {
- "passage": "2026-12-18T18:19:52+00:00",
- "mis_a_jour": 11,
+ "passage": "2026-12-18T18:31:56+00:00",
+ "mis_a_jour": 12,
  "disponibles": 36,
  "total": 36,
- "en_retard": 13,
+ "en_retard": 1,
  "arret": null,
  "erreurs": [
-  "HG=F: HTTP Error 429: Too Many Requests",
-  "NCLR.L: HTTP Error 429: Too Many Requests",
-  "XOP: HTTP Error 429: Too Many Requests"
+  "D5BI.DE: HTTP Error 429: Too Many Requests",
+  "SI=F: HTTP Error 429: Too Many Requests",
+  "PAASI.PA: HTTP Error 429: Too Many Requests",
+  "GLD: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
