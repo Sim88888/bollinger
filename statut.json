@@ -1,14 +1,13 @@
 {
- "passage": "2026-12-17T23:01:27+00:00",
+ "passage": "2026-12-18T01:35:41+00:00",
  "mis_a_jour": 12,
  "disponibles": 36,
  "total": 36,
- "en_retard": 10,
+ "en_retard": 24,
  "arret": null,
  "erreurs": [
-  "XFVT.DE: HTTP Error 429: Too Many Requests",
-  "EURUSD=X: HTTP Error 429: Too Many Requests",
-  "ETH-USD: HTTP Error 429: Too Many Requests"
+  "HG=F: HTTP Error 429: Too Many Requests",
+  "BRK-B: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
