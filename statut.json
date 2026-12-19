@@ -1,14 +1,13 @@
 {
- "passage": "2026-12-18T22:31:34+00:00",
- "mis_a_jour": 2,
+ "passage": "2026-12-19T01:26:59+00:00",
+ "mis_a_jour": 12,
  "disponibles": 36,
  "total": 36,
- "en_retard": 4,
- "arret": "Yahoo refuse cette adresse IP",
+ "en_retard": 24,
+ "arret": null,
  "erreurs": [
-  "D5BI.DE: HTTP Error 429: Too Many Requests",
-  "PAASI.PA: HTTP Error 429: Too Many Requests",
-  "GLD: HTTP Error 429: Too Many Requests"
+  "EEM: HTTP Error 429: Too Many Requests",
+  "XFVT.DE: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
