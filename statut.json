@@ -1,12 +1,14 @@
 {
- "passage": "2026-12-19T14:26:05+00:00",
- "mis_a_jour": 12,
+ "passage": "2026-12-19T14:36:30+00:00",
+ "mis_a_jour": 11,
  "disponibles": 36,
  "total": 36,
- "en_retard": 24,
+ "en_retard": 13,
  "arret": null,
  "erreurs": [
-  "EEM: HTTP Error 429: Too Many Requests"
+  "NCLR.L: HTTP Error 429: Too Many Requests",
+  "EURUSD=X: HTTP Error 429: Too Many Requests",
+  "VFEA.DE: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
