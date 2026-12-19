@@ -1,14 +1,12 @@
 {
- "passage": "2026-12-19T01:59:50+00:00",
- "mis_a_jour": 11,
+ "passage": "2026-12-19T09:19:05+00:00",
+ "mis_a_jour": 12,
  "disponibles": 36,
  "total": 36,
- "en_retard": 0,
+ "en_retard": 24,
  "arret": null,
  "erreurs": [
-  "LIT: HTTP Error 429: Too Many Requests",
-  "PAASI.PA: HTTP Error 429: Too Many Requests",
-  "IEUS: HTTP Error 429: Too Many Requests"
+  "AAXJ: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
