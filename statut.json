@@ -1,15 +1,12 @@
 {
- "passage": "2026-12-19T09:53:05+00:00",
- "mis_a_jour": 11,
+ "passage": "2026-12-19T14:26:05+00:00",
+ "mis_a_jour": 12,
  "disponibles": 36,
  "total": 36,
- "en_retard": 0,
+ "en_retard": 24,
  "arret": null,
  "erreurs": [
-  "COMO.PA: HTTP Error 429: Too Many Requests",
-  "EEM: HTTP Error 429: Too Many Requests",
-  "PA=F: HTTP Error 429: Too Many Requests",
-  "MAGS: HTTP Error 429: Too Many Requests"
+  "EEM: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
