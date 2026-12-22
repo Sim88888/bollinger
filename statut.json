@@ -1,13 +1,14 @@
 {
- "passage": "2026-12-22T20:42:20+00:00",
- "mis_a_jour": 11,
+ "passage": "2026-12-22T20:52:36+00:00",
+ "mis_a_jour": 12,
  "disponibles": 36,
  "total": 36,
- "en_retard": 18,
+ "en_retard": 6,
  "arret": null,
  "erreurs": [
-  "BRK-B: HTTP Error 429: Too Many Requests",
-  "PL=F: HTTP Error 429: Too Many Requests"
+  "IDTP.L: HTTP Error 429: Too Many Requests",
+  "PAASI.PA: HTTP Error 429: Too Many Requests",
+  "GOAI.PA: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
