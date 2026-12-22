@@ -1,12 +1,12 @@
 {
- "passage": "2026-12-22T14:19:25+00:00",
- "mis_a_jour": 11,
+ "passage": "2026-12-22T14:29:33+00:00",
+ "mis_a_jour": 14,
  "disponibles": 36,
  "total": 36,
- "en_retard": 3,
+ "en_retard": 0,
  "arret": null,
  "erreurs": [
-  "D5BI.DE: HTTP Error 429: Too Many Requests"
+  "XOP: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
