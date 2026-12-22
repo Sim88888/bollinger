@@ -1,13 +1,13 @@
 {
- "passage": "2026-12-22T03:25:47+00:00",
- "mis_a_jour": 12,
+ "passage": "2026-12-22T03:36:01+00:00",
+ "mis_a_jour": 11,
  "disponibles": 36,
  "total": 36,
- "en_retard": 24,
+ "en_retard": 13,
  "arret": null,
  "erreurs": [
-  "IDTP.L: HTTP Error 429: Too Many Requests",
-  "NCLR.L: HTTP Error 429: Too Many Requests"
+  "EURUSD=X: HTTP Error 429: Too Many Requests",
+  "PA=F: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
