@@ -1,13 +1,14 @@
 {
- "passage": "2026-12-22T03:36:01+00:00",
- "mis_a_jour": 11,
+ "passage": "2026-12-22T03:46:33+00:00",
+ "mis_a_jour": 12,
  "disponibles": 36,
  "total": 36,
- "en_retard": 13,
+ "en_retard": 1,
  "arret": null,
  "erreurs": [
   "EURUSD=X: HTTP Error 429: Too Many Requests",
-  "PA=F: HTTP Error 429: Too Many Requests"
+  "PL=F: HTTP Error 429: Too Many Requests",
+  "^GSPC: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
