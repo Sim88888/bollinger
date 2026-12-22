@@ -1,13 +1,12 @@
 {
- "passage": "2026-12-22T14:09:32+00:00",
+ "passage": "2026-12-22T14:19:25+00:00",
  "mis_a_jour": 11,
  "disponibles": 36,
  "total": 36,
- "en_retard": 14,
+ "en_retard": 3,
  "arret": null,
  "erreurs": [
-  "ETH-USD: HTTP Error 429: Too Many Requests",
-  "COMO.PA: HTTP Error 429: Too Many Requests"
+  "D5BI.DE: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
