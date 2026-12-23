@@ -1,16 +1,15 @@
 {
- "passage": "2026-12-23T19:49:14+00:00",
+ "passage": "2026-12-23T20:00:21+00:00",
  "mis_a_jour": 12,
  "disponibles": 36,
  "total": 36,
- "en_retard": 24,
+ "en_retard": 12,
  "arret": null,
  "erreurs": [
-  "IDTP.L: HTTP Error 429: Too Many Requests",
-  "^GSPC: HTTP Error 429: Too Many Requests",
-  "EURUSD=X: HTTP Error 429: Too Many Requests",
-  "GOAI.PA: HTTP Error 429: Too Many Requests",
-  "XOP: HTTP Error 429: Too Many Requests"
+  "MAGS: HTTP Error 429: Too Many Requests",
+  "BTC-EUR: HTTP Error 429: Too Many Requests",
+  "AAXJ: HTTP Error 429: Too Many Requests",
+  "BX4.PA: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
