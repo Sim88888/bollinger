@@ -1,13 +1,13 @@
 {
- "passage": "2026-12-23T10:06:09+00:00",
+ "passage": "2026-12-23T10:16:07+00:00",
  "mis_a_jour": 12,
  "disponibles": 36,
  "total": 36,
- "en_retard": 24,
+ "en_retard": 12,
  "arret": null,
  "erreurs": [
-  "PAASI.PA: HTTP Error 429: Too Many Requests",
-  "BTC-EUR: HTTP Error 429: Too Many Requests"
+  "EEM: HTTP Error 429: Too Many Requests",
+  "BRK-B: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
