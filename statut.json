@@ -1,13 +1,13 @@
 {
- "passage": "2026-12-24T10:41:42+00:00",
- "mis_a_jour": 12,
+ "passage": "2026-12-24T10:51:53+00:00",
+ "mis_a_jour": 10,
  "disponibles": 36,
  "total": 36,
- "en_retard": 14,
+ "en_retard": 4,
  "arret": null,
  "erreurs": [
-  "AAXJ: HTTP Error 429: Too Many Requests",
-  "BX4.PA: HTTP Error 429: Too Many Requests"
+  "GLD: HTTP Error 429: Too Many Requests",
+  "EUNM.DE: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
