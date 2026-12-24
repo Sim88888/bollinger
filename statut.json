@@ -1,14 +1,14 @@
 {
- "passage": "2026-12-24T14:00:31+00:00",
- "mis_a_jour": 11,
+ "passage": "2026-12-24T14:11:25+00:00",
+ "mis_a_jour": 12,
  "disponibles": 36,
  "total": 36,
- "en_retard": 15,
+ "en_retard": 3,
  "arret": null,
  "erreurs": [
-  "IDTP.L: HTTP Error 429: Too Many Requests",
   "BX4.PA: HTTP Error 429: Too Many Requests",
-  "PL=F: HTTP Error 429: Too Many Requests"
+  "EUNM.DE: HTTP Error 429: Too Many Requests",
+  "EEM: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
