@@ -1,13 +1,14 @@
 {
- "passage": "2026-12-24T20:01:24+00:00",
- "mis_a_jour": 12,
+ "passage": "2026-12-24T20:12:29+00:00",
+ "mis_a_jour": 11,
  "disponibles": 36,
  "total": 36,
- "en_retard": 24,
+ "en_retard": 13,
  "arret": null,
  "erreurs": [
-  "MAGS: HTTP Error 429: Too Many Requests",
-  "AAXJ: HTTP Error 429: Too Many Requests"
+  "HG=F: HTTP Error 429: Too Many Requests",
+  "^GSPC: HTTP Error 429: Too Many Requests",
+  "VFEA.DE: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
