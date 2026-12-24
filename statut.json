@@ -1,13 +1,15 @@
 {
- "passage": "2026-12-24T00:28:11+00:00",
- "mis_a_jour": 11,
+ "passage": "2026-12-24T00:41:58+00:00",
+ "mis_a_jour": 8,
  "disponibles": 36,
  "total": 36,
- "en_retard": 14,
+ "en_retard": 6,
  "arret": null,
  "erreurs": [
-  "BRK-B: HTTP Error 429: Too Many Requests",
-  "VFEA.DE: HTTP Error 429: Too Many Requests"
+  "IEUS: HTTP Error 429: Too Many Requests",
+  "EUNM.DE: HTTP Error 429: Too Many Requests",
+  "NCLR.L: HTTP Error 429: Too Many Requests",
+  "LTUR.DE: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
