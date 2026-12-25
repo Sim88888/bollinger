@@ -1,15 +1,14 @@
 {
- "passage": "2026-12-25T11:07:20+00:00",
- "mis_a_jour": 10,
+ "passage": "2026-12-25T11:17:00+00:00",
+ "mis_a_jour": 12,
  "disponibles": 36,
  "total": 36,
- "en_retard": 6,
+ "en_retard": 1,
  "arret": null,
  "erreurs": [
-  "BZ=F: HTTP Error 429: Too Many Requests",
-  "EURUSD=X: HTTP Error 429: Too Many Requests",
-  "IUSN.DE: HTTP Error 429: Too Many Requests",
-  "NCLR.L: HTTP Error 429: Too Many Requests"
+  "COMO.PA: HTTP Error 429: Too Many Requests",
+  "EEM: HTTP Error 429: Too Many Requests",
+  "MAGS: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
