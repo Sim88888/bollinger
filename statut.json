@@ -1,15 +1,15 @@
 {
- "passage": "2026-12-25T23:40:34+00:00",
- "mis_a_jour": 9,
+ "passage": "2026-12-25T23:52:18+00:00",
+ "mis_a_jour": 11,
  "disponibles": 36,
  "total": 36,
- "en_retard": 27,
+ "en_retard": 16,
  "arret": null,
  "erreurs": [
-  "COMO.PA: HTTP Error 429: Too Many Requests",
-  "URA: HTTP Error 429: Too Many Requests",
-  "AWAT.PA: HTTP Error 429: Too Many Requests",
-  "SIL: HTTP Error 429: Too Many Requests"
+  "LIT: HTTP Error 429: Too Many Requests",
+  "GDX: HTTP Error 429: Too Many Requests",
+  "NCLR.L: HTTP Error 429: Too Many Requests",
+  "PL=F: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
