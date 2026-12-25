@@ -1,12 +1,15 @@
 {
- "passage": "2026-12-25T00:35:40+00:00",
- "mis_a_jour": 11,
+ "passage": "2026-12-25T00:48:55+00:00",
+ "mis_a_jour": 8,
  "disponibles": 36,
  "total": 36,
- "en_retard": 8,
+ "en_retard": 3,
  "arret": null,
  "erreurs": [
-  "VFEA.DE: HTTP Error 429: Too Many Requests"
+  "VFEA.DE: HTTP Error 429: Too Many Requests",
+  "EEM: HTTP Error 429: Too Many Requests",
+  "TLT: HTTP Error 429: Too Many Requests",
+  "PAASI.PA: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
