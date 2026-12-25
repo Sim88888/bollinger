@@ -1,15 +1,12 @@
 {
- "passage": "2026-12-25T00:26:28+00:00",
- "mis_a_jour": 10,
+ "passage": "2026-12-25T00:35:40+00:00",
+ "mis_a_jour": 11,
  "disponibles": 36,
  "total": 36,
- "en_retard": 19,
+ "en_retard": 8,
  "arret": null,
  "erreurs": [
-  "IUSN.DE: HTTP Error 429: Too Many Requests",
-  "AAXJ: HTTP Error 429: Too Many Requests",
-  "URA: HTTP Error 429: Too Many Requests",
-  "AWAT.PA: HTTP Error 429: Too Many Requests"
+  "VFEA.DE: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
