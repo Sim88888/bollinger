@@ -1,15 +1,15 @@
 {
- "passage": "2026-12-26T10:07:09+00:00",
- "mis_a_jour": 11,
+ "passage": "2026-12-26T10:19:30+00:00",
+ "mis_a_jour": 10,
  "disponibles": 36,
  "total": 36,
- "en_retard": 25,
+ "en_retard": 15,
  "arret": null,
  "erreurs": [
-  "TLT: HTTP Error 429: Too Many Requests",
   "AWAT.PA: HTTP Error 429: Too Many Requests",
-  "LTUR.DE: HTTP Error 429: Too Many Requests",
-  "EUNM.DE: HTTP Error 429: Too Many Requests"
+  "PL=F: HTTP Error 429: Too Many Requests",
+  "BX4.PA: HTTP Error 429: Too Many Requests",
+  "BTC-EUR: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
