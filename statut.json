@@ -1,17 +1,15 @@
 {
- "passage": "2026-12-26T02:53:52+00:00",
- "mis_a_jour": 6,
+ "passage": "2026-12-26T03:06:16+00:00",
+ "mis_a_jour": 11,
  "disponibles": 36,
  "total": 36,
- "en_retard": 9,
+ "en_retard": 3,
  "arret": null,
  "erreurs": [
-  "HG=F: HTTP Error 429: Too Many Requests",
   "VFEA.DE: HTTP Error 429: Too Many Requests",
-  "EURUSD=X: HTTP Error 429: Too Many Requests",
   "D5BI.DE: HTTP Error 429: Too Many Requests",
-  "EEM: HTTP Error 429: Too Many Requests",
-  "PA=F: HTTP Error 429: Too Many Requests"
+  "PA=F: HTTP Error 429: Too Many Requests",
+  "GLD: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
