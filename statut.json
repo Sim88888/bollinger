@@ -1,12 +1,13 @@
 {
- "passage": "2026-12-28T16:38:19+00:00",
- "mis_a_jour": 12,
+ "passage": "2026-12-28T16:48:52+00:00",
+ "mis_a_jour": 11,
  "disponibles": 36,
  "total": 36,
- "en_retard": 13,
+ "en_retard": 2,
  "arret": null,
  "erreurs": [
-  "CW8.PA: HTTP Error 429: Too Many Requests"
+  "PL=F: HTTP Error 429: Too Many Requests",
+  "GLD: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
