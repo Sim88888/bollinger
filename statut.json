@@ -1,15 +1,12 @@
 {
- "passage": "2026-12-29T22:04:59+00:00",
- "mis_a_jour": 9,
+ "passage": "2026-12-29T22:13:06+00:00",
+ "mis_a_jour": 12,
  "disponibles": 37,
  "total": 37,
- "en_retard": 16,
+ "en_retard": 4,
  "arret": null,
  "erreurs": [
-  "LIT: HTTP Error 429: Too Many Requests",
-  "SI=F: HTTP Error 429: Too Many Requests",
-  "NRJC.PA: HTTP Error 429: Too Many Requests",
-  "AAXJ: HTTP Error 429: Too Many Requests"
+  "MAGS: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
