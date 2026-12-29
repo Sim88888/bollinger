@@ -1,14 +1,12 @@
 {
- "passage": "2026-12-29T08:15:22+00:00",
- "mis_a_jour": 11,
+ "passage": "2026-12-29T08:23:43+00:00",
+ "mis_a_jour": 12,
  "disponibles": 37,
  "total": 37,
- "en_retard": 5,
+ "en_retard": 0,
  "arret": null,
  "erreurs": [
-  "IEUS: HTTP Error 429: Too Many Requests",
-  "LTUR.DE: HTTP Error 429: Too Many Requests",
-  "SI=F: HTTP Error 429: Too Many Requests"
+  "MAGS: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
