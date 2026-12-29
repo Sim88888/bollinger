@@ -1,14 +1,13 @@
 {
- "passage": "2026-12-29T15:25:42+00:00",
- "mis_a_jour": 11,
+ "passage": "2026-12-29T15:35:15+00:00",
+ "mis_a_jour": 12,
  "disponibles": 37,
  "total": 37,
- "en_retard": 5,
+ "en_retard": 1,
  "arret": null,
  "erreurs": [
-  "GDX: HTTP Error 429: Too Many Requests",
-  "CW8.PA: HTTP Error 429: Too Many Requests",
-  "EEM: HTTP Error 429: Too Many Requests"
+  "VFEA.DE: HTTP Error 429: Too Many Requests",
+  "HG=F: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
