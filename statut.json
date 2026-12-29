@@ -1,12 +1,12 @@
 {
- "passage": "2026-12-29T08:23:43+00:00",
- "mis_a_jour": 12,
+ "passage": "2026-12-29T11:03:37+00:00",
+ "mis_a_jour": 11,
  "disponibles": 37,
  "total": 37,
- "en_retard": 0,
+ "en_retard": 26,
  "arret": null,
  "erreurs": [
-  "MAGS: HTTP Error 429: Too Many Requests"
+  "GLD: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
