@@ -1,12 +1,12 @@
 {
- "passage": "2026-12-29T01:00:42+00:00",
- "mis_a_jour": 12,
+ "passage": "2026-12-29T01:10:12+00:00",
+ "mis_a_jour": 11,
  "disponibles": 36,
  "total": 36,
- "en_retard": 18,
+ "en_retard": 7,
  "arret": null,
  "erreurs": [
-  "AWAT.PA: HTTP Error 429: Too Many Requests"
+  "HG=F: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
