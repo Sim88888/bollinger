@@ -1,13 +1,12 @@
 {
- "passage": "2026-12-29T15:35:15+00:00",
+ "passage": "2026-12-29T21:51:38+00:00",
  "mis_a_jour": 12,
  "disponibles": 37,
  "total": 37,
- "en_retard": 1,
+ "en_retard": 25,
  "arret": null,
  "erreurs": [
-  "VFEA.DE: HTTP Error 429: Too Many Requests",
-  "HG=F: HTTP Error 429: Too Many Requests"
+  "BX4.PA: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
