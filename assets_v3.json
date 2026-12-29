@@ -39,6 +39,14 @@
       "category": "ACT_DEV"
     },
     {
+      "id": "UKX",
+      "ticker": "^FTSE",
+      "name": "FTSE 100 – indice UK (UKX)",
+      "currency": "GBP",
+      "class": "EQ_UK",
+      "category": "ACT_DEV"
+    },
+    {
       "id": "PAASI",
       "ticker": "PAASI.PA",
       "name": "Asie émergente – Amundi PAASI",
@@ -340,7 +348,8 @@
     "SILVER_MINERS": "Mines d'argent",
     "PLATINUM": "Platine",
     "PALLADIUM": "Palladium",
-    "COPPER": "Cuivre"
+    "COPPER": "Cuivre",
+    "EQ_UK": "Royaume-Uni"
   },
   "categories": {
     "ACT_DEV": {

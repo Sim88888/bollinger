@@ -137,54 +137,6 @@ Bandes de Bollinger calculées sur les <b>clôtures de semaine</b> (dernière s�
 </p>
 </section>
 
-<section id="manage-section" class="bg-slate-800/80 border border-slate-700 rounded-2xl p-6 shadow-lg">
-<h3 class="text-lg font-bold"><i class="fa-solid fa-sliders text-indigo-400 mr-2"></i>Gérer les actifs suivis</h3>
-<p class="text-xs text-slate-400 mt-1">Ajoute ou retire un actif de la liste. À chaque modification, la page produit un fichier <span class="font-mono">assets_v3.json</span> modifié, <b>téléchargé sur votre ordinateur</b> : vous le déposez ensuite vous-même dans GitHub, qui récupère alors automatiquement les cours.</p>
-<div class="grid lg:grid-cols-2 gap-5 mt-5">
-  <div class="bg-slate-900/40 border border-slate-700 rounded-xl p-4">
-    <div class="font-semibold text-slate-200 mb-3"><i class="fa-solid fa-trash-can text-rose-400 mr-2"></i>Supprimer un actif</div>
-    <label class="text-xs text-slate-400" for="mg-del">Actif à retirer de la liste</label>
-    <select id="mg-del" class="mt-1 w-full bg-slate-900 border border-slate-600 rounded-lg px-3 py-2 text-sm"></select>
-    <button id="mg-del-btn" type="button" class="mt-3 bg-rose-600 hover:bg-rose-500 disabled:opacity-50 text-white font-bold px-4 py-2 rounded-lg text-sm"><i class="fa-solid fa-trash-can mr-1"></i>Supprimer</button>
-    <div class="text-xs text-slate-500 mt-3">L'actif n'est plus suivi ni calculé. Les deux canaris ne peuvent pas être supprimés ici.</div>
-  </div>
-  <div class="bg-slate-900/40 border border-slate-700 rounded-xl p-4">
-    <div class="font-semibold text-slate-200 mb-3"><i class="fa-solid fa-circle-plus text-emerald-400 mr-2"></i>Ajouter un actif</div>
-    <div class="text-sm">
-      <label class="text-xs text-slate-400" for="mg-ticker">Ticker Yahoo Finance</label>
-      <input id="mg-ticker" type="text" placeholder="ex. GOAI.PA, VWCE.DE, NVDA, BTC-USD" autocomplete="off" autocapitalize="characters" class="mt-1 w-full bg-slate-900 border border-slate-600 rounded-lg px-3 py-2 font-mono">
-    </div>
-    <details class="mt-3 text-sm">
-      <summary class="cursor-pointer text-xs text-slate-400 hover:text-slate-200">Options (facultatif)</summary>
-      <div class="grid sm:grid-cols-2 gap-3 mt-3">
-        <div class="sm:col-span-2"><label class="text-xs text-slate-400" for="mg-name">Nom affiché (sinon : nom donné par Yahoo)</label>
-          <input id="mg-name" type="text" placeholder="ex. Vanguard FTSE All-World – VWCE" autocomplete="off" class="mt-1 w-full bg-slate-900 border border-slate-600 rounded-lg px-3 py-2"></div>
-        <div><label class="text-xs text-slate-400" for="mg-id">Identifiant court (sinon : début du ticker)</label>
-          <input id="mg-id" type="text" placeholder="ex. VWCE" autocomplete="off" class="mt-1 w-full bg-slate-900 border border-slate-600 rounded-lg px-3 py-2 font-mono"></div>
-        <div><label class="text-xs text-slate-400" for="mg-cat">Catégorie</label>
-          <select id="mg-cat" class="mt-1 w-full bg-slate-900 border border-slate-600 rounded-lg px-3 py-2"></select></div>
-        <div><label class="text-xs text-slate-400" for="mg-class">Classe d'actifs (un seul actif acheté par classe)</label>
-          <select id="mg-class" class="mt-1 w-full bg-slate-900 border border-slate-600 rounded-lg px-3 py-2"><option value="">Une classe à part (par défaut)</option></select></div>
-        <label class="flex items-end gap-2 text-xs text-slate-400 pb-2"><input id="mg-us" type="checkbox"> ETF coté aux États-Unis (non accessible aux particuliers de l'UE : sert de signal)</label>
-      </div>
-    </details>
-    <button id="mg-add-btn" type="button" class="mt-3 bg-emerald-600 hover:bg-emerald-500 disabled:opacity-50 text-white font-bold px-4 py-2 rounded-lg text-sm"><i class="fa-solid fa-circle-plus mr-1"></i>Ajouter l'actif</button>
-    <div class="text-xs text-slate-500 mt-3">Tape uniquement le ticker : le nom est récupéré automatiquement chez Yahoo au prochain passage. Le ticker doit exister sur Yahoo Finance (finance.yahoo.com), sinon l'actif apparaîtra avec « Pas de cours ».</div>
-
-  </div>
-</div>
-<div id="mg-pending" class="hidden"></div>
-<div class="bg-slate-900/40 border border-slate-700 rounded-xl p-4 mt-5">
-  <div class="font-semibold text-slate-200 mb-2"><i class="fa-brands fa-github mr-2"></i>Comment valider la modification sur GitHub</div>
-  <ol class="list-decimal pl-5 space-y-1 text-xs text-slate-400">
-    <li>Le fichier <span class="font-mono text-slate-300">assets_v3.json</span> se télécharge automatiquement. Son nom doit rester exactement celui-ci : si votre navigateur ajoute « (1) », renommez-le.</li>
-    <li>Sur GitHub, ouvrez votre dépôt › <b>Add file</b> › <b>Upload files</b>, glissez le fichier, puis <b>Commit changes</b> : il remplace l'ancien.</li>
-    <li>La mise à jour des cours démarre seule (onglet Actions). La page affiche la nouvelle liste 1 à 2 minutes plus tard ; un nouvel actif indique « Pas de cours » jusqu'à la fin du traitement.</li>
-  </ol>
-</div>
-<div id="mg-msg" class="hidden"></div>
-</section>
-
 </main>
 
 <footer class="border-t border-slate-700 bg-slate-800 py-5 text-center text-xs text-slate-500">
@@ -198,6 +150,7 @@ let CONFIG = {"version": "3.0", "source": "Yahoo Finance Chart API", "refreshHou
 let refreshing = false;
 
 const $ = id => document.getElementById(id);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt = v => `${v>=0?'+':''}${v.toFixed(1)}%`;
 const clamp = (v,a=0,b=100) => Math.max(a,Math.min(b,v));
 
@@ -233,7 +186,6 @@ function loadData(){
         const r=await fetch("assets_v3.json?v="+Date.now(),{cache:"no-store"});
         if(r.ok){ const c=await r.json(); if(Array.isArray(c.offensive)&&Array.isArray(c.canaries)) CONFIG=c; }
       }catch(e){}
-      if(window.__cfgOverride) CONFIG=window.__cfgOverride;   // modification faite dans cette session : Pages peut encore servir l'ancien fichier
       sc.remove(); res(!!BATCH);
     };
     sc.onerror=()=>{sc.remove();res(false);};
@@ -617,7 +569,6 @@ function render(records){
   // ── Produits (actifs en ACHAT) + répartition des signaux
   renderProducts(buys);
   $("n-buy").textContent=buys.length; $("n-watch").textContent=fresh.filter(o=>o.signal==="WATCH").length; $("n-sell").textContent=fresh.filter(o=>o.signal==="VENDRE").length;
-  renderManager();
 }
 
 // ───────── Suivi des actifs achetés (enregistré dans ce navigateur ; sauvegarde possible en fichier) ─────────
@@ -711,122 +662,6 @@ function initPositions(){
       posSave(list); posMsg(list.length+" achat(s) chargé(s).",false); render(LAST_RECORDS);
     }catch(err){ posMsg("Fichier illisible : "+err.message,true); }
   };
-}
-
-// ───────── Module : ajouter / supprimer un actif (produit un assets_v3.json modifié, à déposer sur GitHub) ─────────
-const GH_FILE="assets_v3.json";
-const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const slug=t=>t.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toUpperCase().replace(/[^A-Z0-9]+/g,"_").replace(/^_+|_+$/g,"");
-const mgChanges=[];
-function mgMsg(html,kind){
-  const el=$("mg-msg");
-  el.className="mt-4 text-sm rounded-lg px-4 py-3 border "+(kind==="ok"?"bg-emerald-500/10 border-emerald-500/40 text-emerald-300":kind==="err"?"bg-rose-500/10 border-rose-500/40 text-rose-300":"bg-slate-900/60 border-slate-700 text-slate-300");
-  el.innerHTML=html;
-}
-function downloadJson(cfg){
-  const text=JSON.stringify(cfg,null,2)+"\n";
-  const a=document.createElement("a");
-  try{ a.href=URL.createObjectURL(new Blob([text],{type:"application/json"})); }
-  catch(e){ a.href="data:application/json;charset=utf-8,"+encodeURIComponent(text); }
-  a.download=GH_FILE; document.body.appendChild(a); a.click(); a.remove();
-  if(a.href.startsWith("blob:")) setTimeout(()=>URL.revokeObjectURL(a.href),5000);
-}
-function mutAdd(cfg,a){
-  const all=[...(cfg.canaries||[]),...(cfg.offensive||[])];
-  if(all.some(x=>x.id.toUpperCase()===a.id.toUpperCase())) throw new Error(`L'identifiant « ${a.id} » existe déjà.`);
-  if(all.some(x=>x.ticker.toUpperCase()===a.ticker.toUpperCase())) throw new Error(`Le ticker « ${a.ticker} » est déjà suivi.`);
-  cfg.classes=cfg.classes||{};
-  const o={id:a.id,ticker:a.ticker,name:a.name,currency:a.currency,class:a.cls,category:a.category};
-  if(a.auto) o.auto=true;
-  if(a.us) o.us=true;
-  cfg.offensive.push(o);
-}
-function mutDel(cfg,id){
-  const i=(cfg.offensive||[]).findIndex(x=>x.id===id);
-  if(i<0) throw new Error(`« ${id} » n'est plus dans la liste.`);
-  if(cfg.offensive.length<=1) throw new Error("Il doit rester au moins un actif.");
-  cfg.offensive.splice(i,1);
-}
-function renderPending(){
-  const box=$("mg-pending");
-  if(!mgChanges.length){ box.className="hidden"; box.innerHTML=""; return; }
-  box.className="mt-5 border border-amber-500/50 bg-amber-500/10 rounded-xl p-4 text-sm";
-  box.innerHTML=`<div class="font-semibold text-amber-300"><i class="fa-solid fa-triangle-exclamation mr-1"></i>${mgChanges.length} modification(s) en attente de dépôt sur GitHub</div>
-    <ul class="list-disc pl-5 mt-1 text-slate-300">${mgChanges.map(c=>`<li>${esc(c)}</li>`).join("")}</ul>
-    <div class="text-xs text-slate-400 mt-2">Tant que le fichier n'est pas déposé sur GitHub, ces modifications ne sont appliquées que dans cette page, jusqu'au prochain rechargement. Le dernier fichier téléchargé contient toutes les modifications ci-dessus.</div>
-    <div class="flex flex-wrap items-center gap-4 mt-3">
-      <button id="mg-redl" type="button" class="bg-indigo-600 hover:bg-indigo-500 text-white font-bold px-4 py-2 rounded-lg text-sm"><i class="fa-solid fa-download mr-1"></i>Télécharger à nouveau assets_v3.json</button>
-      <button id="mg-cancel" type="button" class="text-rose-300 hover:underline text-sm">Annuler les modifications en attente</button>
-    </div>`;
-  $("mg-redl").onclick=()=>downloadJson(CONFIG);
-  $("mg-cancel").onclick=async()=>{ window.__cfgOverride=null; mgChanges.length=0; renderPending(); mgMsg("Modifications annulées : la liste d'origine est rechargée.","info"); await refresh(); };
-}
-// applique la modification sur une copie de la liste, la télécharge et l'applique à la page (session en cours)
-async function applyLocal(mutate,summary){
-  if(!CONFIG.categories||!CONFIG.bollinger) throw new Error("La liste d'actifs n'a pas pu être chargée depuis assets_v3.json : rechargez la page (Ctrl+F5) avant de la modifier.");
-  const cfg=JSON.parse(JSON.stringify(CONFIG));
-  mutate(cfg);                                   // validation : lève une erreur avant tout téléchargement
-  window.__cfgOverride=cfg; CONFIG=cfg; mgChanges.push(summary);
-  downloadJson(cfg); renderPending();
-  await refresh();
-}
-const MG_DONE=t=>`✅ ${t} Le fichier <b>assets_v3.json</b> modifié a été téléchargé : déposez-le maintenant dans GitHub (étapes ci-dessous).`;
-let managerReady=false;
-function fillSelect(sel,fill){ const sig=fill.sig; if(sel.dataset.sig===sig) return; const keep=sel.value; sel.innerHTML=""; fill.build(sel); sel.dataset.sig=sig; if([...sel.options].some(o=>o.value===keep)) sel.value=keep; }
-function renderManager(){
-  if(!$("manage-section")) return;
-  const off=(CONFIG.offensive||[]).slice();
-  // liste déroulante de suppression, groupée par catégorie
-  fillSelect($("mg-del"),{sig:JSON.stringify(off.map(x=>[x.id,x.name,catOf(x)])),build:sel=>{
-    const ph=document.createElement("option"); ph.value=""; ph.textContent="— choisir un actif —"; sel.appendChild(ph);
-    const addGroup=(label,list)=>{ if(!list.length) return; const g=document.createElement("optgroup"); g.label=label;
-      list.sort((a,b)=>a.id.localeCompare(b.id)).forEach(x=>{ const o=document.createElement("option"); o.value=x.id; o.textContent=`${x.id} · ${x.name}`; g.appendChild(o); }); sel.appendChild(g); };
-    for(const [c,info] of Object.entries(cats())) addGroup(info.short||info.label,off.filter(x=>catOf(x)===c));
-    addGroup("Autres",off.filter(x=>!cats()[catOf(x)]));
-  }});
-  fillSelect($("mg-cat"),{sig:JSON.stringify(Object.entries(cats()).map(([k,v])=>[k,v.short||v.label])),build:sel=>{
-    Object.entries(cats()).forEach(([k,v])=>{ const o=document.createElement("option"); o.value=k; o.textContent=v.label||v.short||k; sel.appendChild(o); });
-    if(cats().ACT_SEC) sel.value="ACT_SEC";
-  }});
-  const classes=(CONFIG.classes&&Object.keys(CONFIG.classes).length)?CONFIG.classes:DEFAULT_CLASS_LABEL;
-  fillSelect($("mg-class"),{sig:JSON.stringify(classes),build:sel=>{
-    const d0=document.createElement("option"); d0.value=""; d0.textContent="Une classe à part (par défaut)"; sel.appendChild(d0);
-    Object.entries(classes).sort((a,b)=>a[1].localeCompare(b[1],"fr")).forEach(([k,v])=>{ const o=document.createElement("option"); o.value=k; o.textContent=v; sel.appendChild(o); });
-  }});
-  if(managerReady) return;
-  managerReady=true;
-  try{ ["canaris_gh_token","canaris_gh_repo"].forEach(k=>localStorage.removeItem(k)); }catch(e){}   // anciens réglages (jeton GitHub) : effacés de ce navigateur
-  const busy=b=>{ $("mg-add-btn").disabled=b; $("mg-del-btn").disabled=b; };
-  $("mg-del-btn").addEventListener("click",async()=>{
-    const id=$("mg-del").value;
-    if(!id){ mgMsg("Choisissez d'abord un actif dans la liste.","err"); return; }
-    const x=(CONFIG.offensive||[]).find(z=>z.id===id);
-    if(!confirm(`Supprimer « ${id} »${x?` (${x.name})`:""} de la liste des actifs suivis ?`)) return;
-    busy(true);
-    try{ await applyLocal(cfg=>mutDel(cfg,id),`Suppression de ${id}`); mgMsg(MG_DONE(`« ${esc(id)} » supprimé.`),"ok"); $("mg-del").value=""; }
-    catch(e){ mgMsg("❌ "+esc(e.message),"err"); }
-    busy(false);
-  });
-  $("mg-add-btn").addEventListener("click",async()=>{
-    const ticker=$("mg-ticker").value.trim().toUpperCase();
-    if(!ticker){ mgMsg("Saisis le ticker Yahoo de l'actif (ex. GOAI.PA).","err"); return; }
-    if(/\s/.test(ticker)||!/^[A-Z0-9.=^\-]+$/.test(ticker)){ mgMsg("Ticker invalide : lettres, chiffres et . = ^ - uniquement, sans espace.","err"); return; }
-    const all=[...(CONFIG.canaries||[]),...(CONFIG.offensive||[])];
-    const dup=all.find(x=>x.ticker.toUpperCase()===ticker);
-    if(dup){ mgMsg(`« ${esc(ticker)} » est déjà suivi (${esc(dup.id)}) : rien à ajouter.`,"err"); return; }
-    let id=$("mg-id").value.trim().toUpperCase().replace(/[^A-Z0-9_]/g,"");
-    if(!id){ id=ticker.replace(/^\^/,"").split(/[.=\-]/)[0].replace(/[^A-Z0-9_]/g,"")||"ACTIF"; }
-    if(!$("mg-id").value.trim()){ const base=id; let n=2; while(all.some(x=>x.id.toUpperCase()===id)) id=base+(n++); }
-    const typed=$("mg-name").value.replace(/[<>]/g,"").trim();
-    const a={ticker,id,name:typed||ticker,auto:!typed,currency:"EUR",category:$("mg-cat").value||"ACT_SEC",cls:$("mg-class").value||id,newClassLabel:"",us:$("mg-us").checked};
-    busy(true);
-    try{
-      await applyLocal(cfg=>mutAdd(cfg,a),`Ajout de ${id} (${ticker})`);
-      mgMsg(MG_DONE(`« ${esc(id)} » (${esc(ticker)}) ajouté.`),"ok");
-      ["mg-ticker","mg-id","mg-name"].forEach(k=>$(k).value=""); $("mg-us").checked=false;
-    }catch(e){ mgMsg("❌ "+esc(e.message),"err"); }
-    busy(false);
-  });
 }
 
 function nextDecision(){
