@@ -1,15 +1,14 @@
 {
- "passage": "2026-12-30T11:27:13+00:00",
- "mis_a_jour": 11,
+ "passage": "2026-12-30T14:14:46+00:00",
+ "mis_a_jour": 10,
  "disponibles": 37,
  "total": 37,
- "en_retard": 1,
+ "en_retard": 27,
  "arret": null,
  "erreurs": [
-  "TLT: HTTP Error 429: Too Many Requests",
-  "D5BI.DE: HTTP Error 429: Too Many Requests",
-  "BZ=F: HTTP Error 429: Too Many Requests",
-  "LIT: HTTP Error 429: Too Many Requests"
+  "BTC-EUR: HTTP Error 429: Too Many Requests",
+  "^GSPC: HTTP Error 429: Too Many Requests",
+  "HG=F: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
