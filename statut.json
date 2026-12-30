@@ -1,15 +1,15 @@
 {
- "passage": "2026-12-30T14:51:48+00:00",
- "mis_a_jour": 10,
+ "passage": "2026-12-30T20:58:53+00:00",
+ "mis_a_jour": 11,
  "disponibles": 37,
  "total": 37,
- "en_retard": 4,
+ "en_retard": 26,
  "arret": null,
  "erreurs": [
-  "EURUSD=X: HTTP Error 429: Too Many Requests",
-  "EEM: HTTP Error 429: Too Many Requests",
+  "HG=F: HTTP Error 429: Too Many Requests",
   "ETH-USD: HTTP Error 429: Too Many Requests",
-  "^FTSE: HTTP Error 429: Too Many Requests"
+  "GDX: HTTP Error 429: Too Many Requests",
+  "PA=F: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
