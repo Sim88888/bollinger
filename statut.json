@@ -1,14 +1,12 @@
 {
- "passage": "2026-12-31T14:57:13+00:00",
- "mis_a_jour": 11,
+ "passage": "2026-12-31T21:05:38+00:00",
+ "mis_a_jour": 12,
  "disponibles": 37,
  "total": 37,
- "en_retard": 9,
+ "en_retard": 25,
  "arret": null,
  "erreurs": [
-  "CW8.PA: HTTP Error 429: Too Many Requests",
-  "GOAI.PA: HTTP Error 429: Too Many Requests",
-  "MAGS: HTTP Error 429: Too Many Requests"
+  "SIL: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
