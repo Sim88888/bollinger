@@ -1,14 +1,12 @@
 {
- "passage": "2026-12-31T10:59:51+00:00",
- "mis_a_jour": 0,
+ "passage": "2026-12-31T11:08:52+00:00",
+ "mis_a_jour": 11,
  "disponibles": 37,
  "total": 37,
- "en_retard": 37,
- "arret": "Yahoo refuse cette adresse IP",
+ "en_retard": 26,
+ "arret": null,
  "erreurs": [
-  "XOP: HTTP Error 429: Too Many Requests",
-  "IUSN.DE: HTTP Error 429: Too Many Requests",
-  "AWAT.PA: HTTP Error 429: Too Many Requests"
+  "PAASI.PA: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
