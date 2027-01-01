@@ -1,14 +1,12 @@
 {
- "passage": "2027-01-01T02:20:39+00:00",
- "mis_a_jour": 11,
+ "passage": "2027-01-01T02:29:24+00:00",
+ "mis_a_jour": 12,
  "disponibles": 37,
  "total": 37,
- "en_retard": 3,
+ "en_retard": 0,
  "arret": null,
  "erreurs": [
-  "BZ=F: HTTP Error 429: Too Many Requests",
-  "XOP: HTTP Error 429: Too Many Requests",
-  "NRJC.PA: HTTP Error 429: Too Many Requests"
+  "NCLR.L: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
