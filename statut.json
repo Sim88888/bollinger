@@ -1,14 +1,15 @@
 {
- "passage": "2026-12-31T21:37:24+00:00",
+ "passage": "2027-01-01T01:59:08+00:00",
  "mis_a_jour": 12,
  "disponibles": 37,
  "total": 37,
- "en_retard": 1,
+ "en_retard": 25,
  "arret": null,
  "erreurs": [
-  "NRJC.PA: HTTP Error 429: Too Many Requests",
-  "GOAI.PA: HTTP Error 429: Too Many Requests",
-  "MAGS: HTTP Error 429: Too Many Requests"
+  "IDTP.L: HTTP Error 429: Too Many Requests",
+  "GLD: HTTP Error 429: Too Many Requests",
+  "^FTSE: HTTP Error 429: Too Many Requests",
+  "PAASI.PA: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
