@@ -1,13 +1,11 @@
 {
- "passage": "2027-01-01T15:23:39+00:00",
- "mis_a_jour": 10,
+ "passage": "2027-01-01T21:44:23+00:00",
+ "mis_a_jour": 12,
  "disponibles": 37,
  "total": 37,
- "en_retard": 14,
+ "en_retard": 25,
  "arret": null,
  "erreurs": [
-  "MAGS: HTTP Error 429: Too Many Requests",
-  "CW8.PA: HTTP Error 429: Too Many Requests",
   "IUSN.DE: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
