@@ -1,12 +1,15 @@
 {
- "passage": "2027-01-01T21:53:27+00:00",
- "mis_a_jour": 12,
+ "passage": "2027-01-01T22:05:07+00:00",
+ "mis_a_jour": 11,
  "disponibles": 37,
  "total": 37,
- "en_retard": 13,
+ "en_retard": 2,
  "arret": null,
  "erreurs": [
-  "VFEA.DE: HTTP Error 429: Too Many Requests"
+  "BTC-EUR: HTTP Error 429: Too Many Requests",
+  "HG=F: HTTP Error 429: Too Many Requests",
+  "AAXJ: HTTP Error 429: Too Many Requests",
+  "EURUSD=X: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
