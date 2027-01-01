@@ -1,15 +1,15 @@
 {
- "passage": "2027-01-01T11:23:09+00:00",
- "mis_a_jour": 11,
+ "passage": "2027-01-01T11:34:03+00:00",
+ "mis_a_jour": 12,
  "disponibles": 37,
  "total": 37,
- "en_retard": 14,
+ "en_retard": 2,
  "arret": null,
  "erreurs": [
   "AAXJ: HTTP Error 429: Too Many Requests",
-  "PL=F: HTTP Error 429: Too Many Requests",
-  "EEM: HTTP Error 429: Too Many Requests",
-  "D5BI.DE: HTTP Error 429: Too Many Requests"
+  "NRJC.PA: HTTP Error 429: Too Many Requests",
+  "EURUSD=X: HTTP Error 429: Too Many Requests",
+  "SIL: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
