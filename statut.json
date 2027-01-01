@@ -1,13 +1,15 @@
 {
- "passage": "2027-01-01T03:02:43+00:00",
- "mis_a_jour": 11,
+ "passage": "2027-01-01T03:13:03+00:00",
+ "mis_a_jour": 12,
  "disponibles": 37,
  "total": 37,
- "en_retard": 10,
+ "en_retard": 8,
  "arret": null,
  "erreurs": [
-  "VFEA.DE: HTTP Error 429: Too Many Requests",
-  "AAXJ: HTTP Error 429: Too Many Requests"
+  "SI=F: HTTP Error 429: Too Many Requests",
+  "XFVT.DE: HTTP Error 429: Too Many Requests",
+  "TLT: HTTP Error 429: Too Many Requests",
+  "NRJC.PA: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
