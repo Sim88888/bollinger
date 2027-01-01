@@ -1,14 +1,14 @@
 {
- "passage": "2027-01-01T03:23:51+00:00",
+ "passage": "2027-01-01T11:12:13+00:00",
  "mis_a_jour": 12,
  "disponibles": 37,
  "total": 37,
- "en_retard": 0,
+ "en_retard": 25,
  "arret": null,
  "erreurs": [
-  "IUSN.DE: HTTP Error 429: Too Many Requests",
-  "AWAT.PA: HTTP Error 429: Too Many Requests",
-  "IDTP.L: HTTP Error 429: Too Many Requests"
+  "GLD: HTTP Error 429: Too Many Requests",
+  "BTC-EUR: HTTP Error 429: Too Many Requests",
+  "IEUS: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
