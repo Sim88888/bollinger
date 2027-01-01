@@ -1,12 +1,12 @@
 {
- "passage": "2027-01-01T21:44:23+00:00",
+ "passage": "2027-01-01T21:53:27+00:00",
  "mis_a_jour": 12,
  "disponibles": 37,
  "total": 37,
- "en_retard": 25,
+ "en_retard": 13,
  "arret": null,
  "erreurs": [
-  "IUSN.DE: HTTP Error 429: Too Many Requests"
+  "VFEA.DE: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
