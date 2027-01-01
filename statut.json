@@ -1,12 +1,14 @@
 {
- "passage": "2027-01-01T15:03:50+00:00",
- "mis_a_jour": 12,
+ "passage": "2027-01-01T15:11:31+00:00",
+ "mis_a_jour": 0,
  "disponibles": 37,
  "total": 37,
  "en_retard": 24,
- "arret": null,
+ "arret": "Yahoo refuse cette adresse IP",
  "erreurs": [
-  "BTC-EUR: HTTP Error 429: Too Many Requests"
+  "D5BI.DE: HTTP Error 429: Too Many Requests",
+  "XOP: HTTP Error 429: Too Many Requests",
+  "GOAI.PA: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
