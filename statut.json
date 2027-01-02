@@ -1,14 +1,12 @@
 {
- "passage": "2027-01-02T10:30:29+00:00",
+ "passage": "2027-01-02T10:39:25+00:00",
  "mis_a_jour": 11,
  "disponibles": 37,
  "total": 37,
- "en_retard": 26,
+ "en_retard": 15,
  "arret": null,
  "erreurs": [
-  "GLD: HTTP Error 429: Too Many Requests",
-  "BRK-B: HTTP Error 429: Too Many Requests",
-  "ETH-USD: HTTP Error 429: Too Many Requests"
+  "IEUS: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
