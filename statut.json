@@ -1,13 +1,15 @@
 {
- "passage": "2027-01-02T15:57:35+00:00",
+ "passage": "2027-01-02T16:09:32+00:00",
  "mis_a_jour": 11,
  "disponibles": 37,
  "total": 37,
- "en_retard": 2,
+ "en_retard": 0,
  "arret": null,
  "erreurs": [
-  "AWAT.PA: HTTP Error 429: Too Many Requests",
-  "SIL: HTTP Error 429: Too Many Requests"
+  "LTUR.DE: HTTP Error 429: Too Many Requests",
+  "URA: HTTP Error 429: Too Many Requests",
+  "XFVT.DE: HTTP Error 429: Too Many Requests",
+  "VFEA.DE: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
