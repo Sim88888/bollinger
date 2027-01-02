@@ -1,12 +1,13 @@
 {
- "passage": "2027-01-02T10:39:25+00:00",
- "mis_a_jour": 11,
+ "passage": "2027-01-02T10:49:29+00:00",
+ "mis_a_jour": 12,
  "disponibles": 37,
  "total": 37,
- "en_retard": 15,
+ "en_retard": 3,
  "arret": null,
  "erreurs": [
-  "IEUS: HTTP Error 429: Too Many Requests"
+  "HG=F: HTTP Error 429: Too Many Requests",
+  "CW8.PA: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
