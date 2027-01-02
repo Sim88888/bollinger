@@ -1,12 +1,12 @@
 {
- "passage": "2027-01-02T03:08:19+00:00",
+ "passage": "2027-01-02T03:17:13+00:00",
  "mis_a_jour": 12,
  "disponibles": 37,
  "total": 37,
- "en_retard": 14,
+ "en_retard": 2,
  "arret": null,
  "erreurs": [
-  "SI=F: HTTP Error 429: Too Many Requests"
+  "NCLR.L: HTTP Error 429: Too Many Requests"
  ],
  "sans_cours": []
 }
